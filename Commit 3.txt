@@ -1,0 +1,4 @@
+﻿Apr 15, 2026
+
+
+In Part 3, our main goal was the use of the im2col + GEMM way for implementing convolution instead of a standard solution based on nested loops. In terms of teamwork, we implemented the function called conv2d_im2col_gemm, which included several key steps. First, we created an input matrix out of our feature maps with the help of the im2col approach by transforming each window of the picture into the row of the matrix. Then, we created the matrix of filter columns. Next, we applied matrix multiplication (GEMM) to both matrices to obtain the results of convolution calculations. At last, we added the bias for each output channel and then reshaped our matrix into the tensor form comparing it to the reference one with nearly zero difference.
